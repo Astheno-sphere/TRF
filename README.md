@@ -146,3 +146,10 @@ MIT (`LICENSE`). The synthetic data are Synthea output; provenance in `data/synt
 ## Changes
 
 Every change to the code is logged in [`CHANGE_TRAIL.md`](CHANGE_TRAIL.md), with the tests that gate it. Releases are archived on Zenodo; the concept DOI above always resolves to the latest version.
+
+## Keywords
+
+crypto-erasure, cryptographic erasure, crypto-shredding, EHDS, GDPR, health
+data, cross-border audit trail, data retention, feasibility model, formal
+verification, Z3, SMT, AES-256-GCM, Merkle tree, FHIR, Synthea, Streamlit,
+privacy engineering, Norway, MSc thesis artefact
